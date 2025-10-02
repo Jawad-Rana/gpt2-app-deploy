@@ -1,0 +1,4 @@
+
+my_gpt2/model.safetensors
+*.safetensors
+*.bin  # Agar aur large files hain
